@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Aditya 👋
 
-<!--
-**adityat0189/adityat0189** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year CSE student at DSCE, Bangalore.
 
-Here are some ideas to get you started:
+## About me
+- Learning DSA in Python.
+- Building projects with Python and MySQL
+- Aiming for hackathons and open source
+- Learning Python tools(NumPy)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+
+## Reach me
+- LinkedIn: [Aditya Tiwari](https://www.linkedin.com/in/aditya-tiwari-51866b412/)
+- Email: [adityat0189@gmail.com](mailto:adityat0189@gmail.com)
