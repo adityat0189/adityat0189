@@ -1,6 +1,6 @@
 # Hi, I'm Aditya 👋
 
-First-year CSE student at DSCE, Bangalore.
+CSE student
 
 ## About me
 - Learning DSA in Python.
